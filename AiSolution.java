@@ -98,7 +98,7 @@ public class AiSolution extends JFrame {
     }
 
     public static void main(String[] args) {
-        currentBoardState = 0x1FFFFFFFFL ^ (1L << 18); 
+        currentBoardState = 0x1FFFFFFFFFL ^ (1L << 18);
 
         AiSolution app = new AiSolution();
         SwingUtilities.invokeLater(() -> app.setVisible(true));
